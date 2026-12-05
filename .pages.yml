@@ -1,0 +1,18 @@
+media:
+  input: src/assets/oeuvres
+  output: ../../assets/oeuvres
+
+content:
+  - name: oeuvres
+    label: Œuvres
+    path: src/content/oeuvres
+    type: collection
+    fields:
+      - { name: titre, label: Titre, type: string, required: true }
+      - { name: annee, label: Année, type: number, required: true }
+      - { name: medium, label: Médium, type: string, required: true }
+      - { name: papier, label: Papier, type: string, required: true }
+      - { name: dimensions, label: Dimensions, type: string, required: true }
+      - { name: prix, label: Prix ($), type: number }
+      - { name: statut, label: Statut, type: select, options: { values: [Disponible, Vendu] } }
+      - { name: image, label: Scan haute résolution, type: image, required: true }
