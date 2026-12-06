@@ -16,3 +16,12 @@ content:
       - { name: prix, label: Prix ($), type: number }
       - { name: statut, label: Statut, type: select, options: { values: [Disponible, Vendu] } }
       - { name: image, label: Scan haute résolution, type: image, required: true }
+      - name: corpus
+        label: Corpus / Série
+        type: select
+        required: true
+        options:
+          values:
+            - { value: "encre-et-lavis", label: "Encre et lavis" }
+            - { value: "gravures", label: "Gravures" }
+            - { value: "carnets", label: "Carnets d'études" }
